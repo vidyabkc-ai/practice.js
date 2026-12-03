@@ -1,0 +1,15 @@
+console.log(NaN===NaN);
+console.log(NaN===null);
+console.log(NaN==NaN);
+console.log(5=="5");
+console.log("true"===true);
+console.log(null===undefined);
+console.log(null==undefined);
+console.log(0.1+0.2===0.3);
+console.log(0.1+0.2==0.3);
+console.log(0===null);
+console.log("hello"==" ");
+console.log('true'===true);
+console.log(true===1);
+console.log(true==1);
+console.log(null==="");
